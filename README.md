@@ -226,6 +226,14 @@ Never publish without asking.
 
 Details and the current plan comparison are on the [pricing page](https://www.releasepad.io/pricing/). Start with a free account at [pro.releasepad.io/account/sign-up](https://pro.releasepad.io/account/sign-up).
 
+## Glama listing
+
+ReleasePad is listed on Glama, where you can browse the server's tools and check its quality score:
+
+[![ReleasePad MCP connector](https://glama.ai/mcp/connectors/io.releasepad/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.releasepad/mcp)
+
+Listing pages: [connector](https://glama.ai/mcp/connectors/io.releasepad/mcp) and [server](https://glama.ai/mcp/servers/felixmacx/releasepad-mcp-server).
+
 ## Documentation and support
 
 - Feature page: [releasepad.io/features/mcp-server](https://www.releasepad.io/features/mcp-server/)
